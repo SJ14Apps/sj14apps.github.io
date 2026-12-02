@@ -4,16 +4,42 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy - Json List</title>
+    <link rel="stylesheet" href="../../css/style.css">
     <style>
-        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 40px; max-width: 800px;
-            background: #000912;
+        body {
+            --primary-color: var(--nav-bg-color);
+            --bg-color: var(--gray-color) ;
+            line-height: 1.6;
+            background-color: black;
+            margin: 0;
+            padding: 0;
             color: white;
         }
-        h1, h2 { color: #d5d4d4; }
-        p { color: #ededed; }
+        .container {
+            max-width: 800px;
+
+            margin: 70px auto 50px;
+            padding: 40px;
+            background: var(--bg-color);
+            border-radius: 28px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+        h1, h2 { color: var(--primary-color); }
     </style>
+
+    <script>
+        const pageName = "JsonList"
+        const projectName = "Json List"
+        const navList = [
+            {text: "Home", href: "/?noSplash"},
+            {text: "Top", href: "#content"},
+            {text: "Json List", href: "../JsonList"},
+        ]
+    </script>
 </head>
 <body>
+<div id="nav"></div>
+<div id="content" class="container">
     <h1>Privacy Policy for Json List</h1>
     <p><strong>Last updated:</strong> 24.10.2025</p>
 
@@ -28,13 +54,13 @@
     <h2>Third-Party Libraries</h2>
     <p>
         Json List uses the following libraries:
-        <ul>
-            <li><strong>OkHttp</strong> – used only for optional, user-initiated network requests.</li>
-            <li><strong>Gson</strong> – used locally for JSON parsing.</li>
-        </ul>
-        These libraries do not collect or share any personal data on their own.
-        <br><br>
-        Json List also uses various open-source UI libraries to provide dialog and interface components. These libraries operate entirely on-device and do not collect, store, or transmit any user data.
+    <ul>
+        <li><strong>OkHttp</strong> – used only for optional, user-initiated network requests.</li>
+        <li><strong>Gson</strong> – used locally for JSON parsing.</li>
+    </ul>
+    These libraries do not collect or share any personal data on their own.
+    <br><br>
+    Json List also uses various open-source UI libraries to provide dialog and interface components. These libraries operate entirely on-device and do not collect, store, or transmit any user data.
     </p>
 
     <h2>Data Sharing</h2>
@@ -49,5 +75,11 @@
     <h2>Contact</h2>
     <p>If you have any questions about this policy, please contact us at:</p>
     <p><a href="mailto:info@sj14apps.com" style="color: #cfcfcf">info@sj14apps.com</a></p>
+</div>
+<footer id="footer"></footer>
+
+<script src="/js/loadTemplates.js"></script>
+<script src="/js/script.js"></script>
+<script src="/js/updateColors.js"></script>
 </body>
 </html>

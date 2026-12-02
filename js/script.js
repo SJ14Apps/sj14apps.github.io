@@ -24,12 +24,16 @@ function addEvents() {
         }
     }, false);
 
-    document.getElementById('main').addEventListener('click', function (e) {
+    let main = document.getElementById("main");
+    if (main) {
+        document.getElementById('main').addEventListener('click', function (e) {
 
-        if (!isNavOpen && e.target !== this)
-            return;
-        showNav();
-    })
+            if (!isNavOpen && e.target !== this)
+                return;
+            showNav();
+        })
+    }
+
 }
 
 function showNav() {
