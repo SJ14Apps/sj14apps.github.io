@@ -11,7 +11,10 @@
 }
 
 
-.hljs {
+.hljs,
+.markdown-container pre code {
+    display: block;
+    overflow-x: auto;
     border-radius: 20px;
     padding: 10px;
     background: hsl(var(--accent) ,30%, 20%);
@@ -23,4 +26,124 @@
 
 .markdown-container a:hover {
     color: white;
+}
+
+.markdown-container .table-wrapper {
+    overflow-x: auto;
+    margin: 16px 0;
+    border-radius: 12px;
+    border: 1px solid hsl(var(--accent), 40%, 25%);
+}
+
+.markdown-container table {
+    width: 100%;
+    border-collapse: collapse;
+    background: hsl(var(--accent), 35%, 14%);
+    text-align: left;
+}
+
+.markdown-container th,
+.markdown-container td {
+    padding: 10px 14px;
+    border-bottom: 1px solid hsl(var(--accent), 35%, 22%);
+    border-right: 1px solid hsl(var(--accent), 35%, 20%);
+    line-height: 1.4;
+}
+
+.markdown-container th:last-child,
+.markdown-container td:last-child {
+    border-right: none;
+}
+
+.markdown-container tr:last-child td {
+    border-bottom: none;
+}
+
+.markdown-container thead th {
+    background: hsl(var(--accent), 45%, 20%);
+    color: hsl(var(--accent), 100%, 90%);
+    font-weight: 600;
+}
+
+.markdown-container tbody tr:nth-child(even) {
+    background: hsl(var(--accent), 35%, 17%);
+}
+
+.markdown-container tbody tr:hover {
+    background: hsl(var(--accent), 45%, 22%);
+    transition: background 0.2s;
+}
+
+.markdown-container blockquote {
+    margin: 16px 0;
+    padding: 12px 16px;
+    border-left: 4px solid hsl(var(--accent), 70%, 45%);
+    background: hsl(var(--accent), 35%, 15%);
+    border-radius: 0 12px 12px 0;
+    color: #dcdcdc;
+    line-height: 1.4;
+}
+
+.markdown-container blockquote > :first-child {
+    margin-top: 0;
+}
+
+.markdown-container blockquote > :last-child {
+    margin-bottom: 0;
+}
+
+.markdown-container .markdown-alert {
+    --alert-color: #4493f8;
+    --alert-bg: rgba(68, 147, 248, 0.12);
+    margin: 16px 0;
+    padding: 12px 16px;
+    border-left: 4px solid var(--alert-color);
+    background: var(--alert-bg);
+    border-radius: 0 12px 12px 0;
+    line-height: 1.4;
+}
+
+.markdown-container .markdown-alert > :last-child {
+    margin-bottom: 0;
+}
+
+.markdown-container .markdown-alert-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 8px 0;
+    font-weight: 600;
+    color: var(--alert-color);
+}
+
+.markdown-container .markdown-alert-title svg {
+    width: 16px;
+    height: 16px;
+    fill: currentColor;
+    flex-shrink: 0;
+}
+
+.markdown-container .markdown-alert-note {
+    --alert-color: #4493f8;
+    --alert-bg: rgba(68, 147, 248, 0.12);
+}
+
+.markdown-container .markdown-alert-tip {
+    --alert-color: #3fb950;
+    --alert-bg: rgba(63, 185, 80, 0.12);
+}
+
+.markdown-container .markdown-alert-important {
+    --alert-color: #ab7df8;
+    --alert-bg: rgba(171, 125, 248, 0.12);
+}
+
+.markdown-container .markdown-alert-warning {
+    --alert-color: #d29922;
+    --alert-bg: rgba(210, 153, 34, 0.12);
+}
+
+.markdown-container .markdown-alert-caution {
+    --alert-color: #f85149;
+    --alert-bg: rgba(248, 81, 73, 0.12);
 }
